@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Running Game</title>
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      background-color: #f0f0f0;
+      font-family: Arial, sans-serif;
+    }
+    canvas {
+      border: 2px solid #333;
+      background-color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <h1>Mini Runner</h1>
+  <canvas id="gameCanvas" width="600" height="200"></canvas>
+  <p>Press 'Space' to Jump!</p>
+  <p>Score: <span id="score">0</span></p>
+
+  <script src="game.js"></script>
+</body>
+</html>
